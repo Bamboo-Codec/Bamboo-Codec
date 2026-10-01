@@ -70,12 +70,12 @@ En mi tiempo libre desarrollo herramientas para desarrolladores (dev tools) y di
 
 <!-- start_stats -->
 
-### 📊 Actividad de Septiembre 2026
+### 📊 Actividad de Octubre 2026
 | Tipo | Cantidad |
 | :--- | :---: |
 | ✨ Features | 0 |
 | 🐛 Fixes | 0 |
-| 📝 Docs | 14 |
+| 📝 Docs | 0 |
 | 🔨 Refactor | 0 |
 | 🔧 Chore | 0 |
 | 📌 Task | 0 |
