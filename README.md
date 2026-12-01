@@ -70,7 +70,7 @@ En mi tiempo libre desarrollo herramientas para desarrolladores (dev tools) y di
 
 <!-- start_stats -->
 
-### 📊 Actividad de Noviembre 2026
+### 📊 Actividad de Diciembre 2026
 | Tipo | Cantidad |
 | :--- | :---: |
 | ✨ Features | 0 |
